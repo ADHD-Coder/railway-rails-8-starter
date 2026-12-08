@@ -19,7 +19,9 @@ If you’re tired of copy-pasting the same setup every time you spin up a new pr
 
 Want everything done for you?
 
-[![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/deploy/z3hsm9?referralCode=oePuom)
+[![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/deploy/railwayrails8starter?referralCode=oePuom&utm_medium=integration&utm_source=template&utm_campaign=generic)
+
+Or use the [direct link here](https://railway.com/deploy/railwayrails8starter?referralCode=oePuom&utm_medium=integration&utm_source=template&utm_campaign=generic).
 
 Then just:
 
